@@ -1,0 +1,22 @@
+{
+  "sales": [
+    {
+      "sale_id": 1,
+      "customer_id": 1,
+      "product": "Laptop",
+      "amount": 1200
+    },
+    {
+      "sale_id": 2,
+      "customer_id": 2,
+      "product": "Phone",
+      "amount": 800
+    },
+    {
+      "sale_id": 3,
+      "customer_id": 1,
+      "product": "Mouse",
+      "amount": 25
+    }
+  ]
+}
